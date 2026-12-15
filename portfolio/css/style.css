@@ -133,6 +133,29 @@ ul {
   outline-offset: 3px;
 }
 
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-primary);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.28);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(99, 102, 241, 0.55);
+}
+
+::selection {
+  background: rgba(99, 102, 241, 0.32);
+  color: var(--text-primary);
+}
+
 .skip-link {
   position: fixed;
   top: -100px;
