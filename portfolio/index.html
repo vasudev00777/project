@@ -1,0 +1,1037 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Personal portfolio of Vasudev V Nair — 20-year-old B.Tech Student, Aspiring Software Developer & Tech Enthusiast. Built with HTML5, CSS3, and Vanilla JavaScript." />
+  <title>Vasudev V Nair — Software Developer Portfolio</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg" />
+
+  <!-- Typography (gracefully falls back to system UI fonts if offline) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Accessibility Skip Link -->
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Scroll Progress Bar -->
+  <div class="scroll-progress" aria-hidden="true">
+    <div class="scroll-progress__bar" id="scroll-progress-bar"></div>
+  </div>
+
+  <!-- =========================================================
+       NAVIGATION HEADER
+  ========================================================= -->
+  <header class="site-header" id="site-header">
+    <nav class="nav container" aria-label="Primary Navigation">
+      <a href="#home" class="nav__brand" aria-label="Back to top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="16 18 22 12 16 6"></polyline>
+            <polyline points="8 6 2 12 8 18"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">Vasudev V Nair</span>
+      </a>
+
+      <ul class="nav__links" id="nav-links">
+        <li><a href="#about" class="nav__link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav__link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="nav__link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="nav__link" data-section="education">Education</a></li>
+        <li><a href="#certifications" class="nav__link" data-section="certifications">Credentials</a></li>
+        <li><a href="#contact" class="nav__link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <!-- Dark / Light Mode Toggle -->
+        <button
+          type="button"
+          class="icon-btn theme-toggle"
+          id="theme-toggle"
+          aria-label="Toggle light and dark theme"
+          title="Toggle theme"
+        >
+          <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <!-- Mobile Hamburger Button -->
+        <button
+          type="button"
+          class="icon-btn nav__toggle"
+          id="nav-toggle"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-menu"
+        >
+          <span class="hamburger" aria-hidden="true">
+            <span></span>
+            <span></span>
+            <span></span>
+          </span>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-menu" id="mobile-menu" aria-hidden="true">
+      <ul class="mobile-menu__list">
+        <li><a href="#about" class="mobile-menu__link" data-section="about">About</a></li>
+        <li><a href="#skills" class="mobile-menu__link" data-section="skills">Skills</a></li>
+        <li><a href="#projects" class="mobile-menu__link" data-section="projects">Projects</a></li>
+        <li><a href="#education" class="mobile-menu__link" data-section="education">Education</a></li>
+        <li><a href="#certifications" class="mobile-menu__link" data-section="certifications">Certifications &amp; Achievements</a></li>
+        <li><a href="#contact" class="mobile-menu__link" data-section="contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- =========================================================
+         1. HERO SECTION
+    ========================================================= -->
+    <section class="hero section" id="home">
+      <!-- Animated Background Elements -->
+      <div class="hero__bg" aria-hidden="true">
+        <canvas class="hero__canvas" id="hero-canvas"></canvas>
+        <div class="hero__grid"></div>
+        <div class="hero__orb hero__orb--one"></div>
+        <div class="hero__orb hero__orb--two"></div>
+        <div class="hero__orb hero__orb--three"></div>
+      </div>
+
+      <div class="container hero__container">
+        <div class="hero__content">
+          <div class="hero__badge reveal">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>B.Tech Student &bull; Open to Opportunities</span>
+          </div>
+
+          <h1 class="hero__title reveal" style="--reveal-delay: 80ms;">
+            Hi, I&rsquo;m <span class="gradient-text">Vasudev V Nair</span>
+          </h1>
+
+          <p class="hero__subtitle reveal" style="--reveal-delay: 160ms;">
+            Aspiring Software Developer &amp; Tech Enthusiast.
+          </p>
+
+          <p class="hero__description reveal" style="--reveal-delay: 240ms;">
+            I enjoy turning complex problems into clean, reliable software and intuitive digital interfaces. Currently focused on full-stack web fundamentals, algorithms, and practical hardware-software systems.
+          </p>
+
+          <div class="hero__actions reveal" style="--reveal-delay: 320ms;">
+            <a href="#projects" class="btn btn--primary">
+              <span>Explore My Work</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+            <a href="#contact" class="btn btn--secondary">
+              <span>Contact Me</span>
+            </a>
+          </div>
+
+          <div class="hero__meta reveal" style="--reveal-delay: 400ms;">
+            <div class="hero__meta-item">
+              <span class="mono-label">STATUS</span>
+              <span>B.Tech Student</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="mono-label">AGE</span>
+              <span>20</span>
+            </div>
+            <div class="hero__meta-divider" aria-hidden="true"></div>
+            <div class="hero__meta-item">
+              <span class="mono-label">FOCUS</span>
+              <span>Software Engineering &amp; UI</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Profile Image Placeholder Card -->
+        <div class="hero__visual reveal" style="--reveal-delay: 200ms;">
+          <div class="profile-frame glass-card" data-tilt>
+            <div class="profile-frame__glow" aria-hidden="true"></div>
+            <img
+              src="assets/images/profile.jpg"
+              alt="Profile portrait of Vasudev V Nair"
+              class="profile-frame__img"
+              width="420"
+              height="420"
+            />
+            <div class="profile-frame__caption">
+              <span class="mono-label">// VASUDEV V NAIR</span>
+              <span class="profile-chip">B.Tech &bull; Age 20</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-cue" aria-label="Scroll down to About section">
+        <span class="scroll-cue__mouse" aria-hidden="true">
+          <span class="scroll-cue__wheel"></span>
+        </span>
+        <span class="scroll-cue__text">Scroll</span>
+      </a>
+    </section>
+
+    <!-- =========================================================
+         2. ABOUT ME SECTION
+    ========================================================= -->
+    <section class="about section" id="about">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">01 / ABOUT ME</span>
+          <h2 class="section-title">Crafting thoughtful software with curiosity and discipline.</h2>
+        </div>
+
+        <div class="about__grid">
+          <article class="about__bio glass-card reveal">
+            <h3 class="card-heading">Who I Am</h3>
+            <p>
+              I am Vasudev V Nair, a 20-year-old B.Tech Computer Science student with a strong passion for programming, software development, and emerging technologies. I love understanding how systems work from the ground up&mdash;from low-level sensor logic to responsive, user-centered web interfaces.
+            </p>
+            <p>
+              Whether I am structuring clean frontend layouts, exploring backend architectures, or experimenting with embedded hardware concepts, I strive to write maintainable code and build solutions that solve real-world problems.
+            </p>
+
+            <div class="about__edu-summary">
+              <div class="edu-pill">
+                <span class="mono-label">CURRENTLY PURSUING</span>
+                <strong>B.Tech in Computer Science</strong>
+                <span>[University / College Name] &bull; [Expected Graduation Year]</span>
+              </div>
+            </div>
+          </article>
+
+          <div class="about__highlights">
+            <article class="highlight-card glass-card reveal" style="--reveal-delay: 80ms;">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                  <polyline points="2 17 12 22 22 17"></polyline>
+                  <polyline points="2 12 12 17 22 12"></polyline>
+                </svg>
+              </div>
+              <h4>Systems &amp; Full-Stack Mindset</h4>
+              <p>Comfortable bridging interface design, application logic, data storage, and hardware-assisted prototypes.</p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" style="--reveal-delay: 140ms;">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 20h9"></path>
+                  <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+                </svg>
+              </div>
+              <h4>Design-First Engineering</h4>
+              <p>Focused on responsive typography, accessible layouts, and subtle micro-interactions that elevate usability.</p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" style="--reveal-delay: 200ms;">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="10"></circle>
+                  <polyline points="12 6 12 12 16 14"></polyline>
+                </svg>
+              </div>
+              <h4>Continuous Learner</h4>
+              <p>Actively sharpening problem-solving skills through coursework, side projects, and modern engineering workflows.</p>
+            </article>
+
+            <article class="highlight-card glass-card reveal" style="--reveal-delay: 260ms;">
+              <div class="highlight-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
+                  <circle cx="9" cy="7" r="4"></circle>
+                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
+                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
+                </svg>
+              </div>
+              <h4>Collaborative Builder</h4>
+              <p>Value clear documentation, version control discipline, and constructive code reviews in team environments.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. SKILLS SECTION
+    ========================================================= -->
+    <section class="skills section" id="skills">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">02 / TECHNICAL SKILLS</span>
+          <h2 class="section-title">Core tools and technologies I build with.</h2>
+          <p class="section-subtitle">
+            Organized across languages, frontend engineering, backend concepts, databases, and developer tooling. (Adjust proficiency bars to match your experience.)
+          </p>
+        </div>
+
+        <div class="skills__grid">
+          <!-- Category 1: Programming Languages -->
+          <article class="skill-card glass-card reveal">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="16 18 22 12 16 6"></polyline>
+                  <polyline points="8 6 2 12 8 18"></polyline>
+                </svg>
+              </div>
+              <div>
+                <h3>Programming Languages</h3>
+                <span class="mono-label">5 CORE LANGUAGES</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item__row"><span>C / C++</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="C and C++ proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 82%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Python</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Python proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 80%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>JavaScript (ES6+)</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="JavaScript proficiency" aria-valuenow="78" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 78%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Java</span><span class="skill-level">Intermediate</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Java proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 70%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 2: Frontend Development -->
+          <article class="skill-card glass-card reveal" style="--reveal-delay: 80ms;">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                  <line x1="3" y1="9" x2="21" y2="9"></line>
+                  <line x1="9" y1="21" x2="9" y2="9"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Frontend Development</h3>
+                <span class="mono-label">UI &amp; INTERACTIVITY</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item__row"><span>HTML5 &amp; Semantic Markup</span><span class="skill-level">Strong</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="HTML5 proficiency" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 90%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>CSS3 / Flexbox / Grid</span><span class="skill-level">Strong</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="CSS3 proficiency" aria-valuenow="86" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 86%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>DOM &amp; Vanilla JS</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Vanilla JavaScript proficiency" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 80%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Responsive UI &amp; A11y</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Responsive UI proficiency" aria-valuenow="82" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 82%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 3: Backend Technologies -->
+          <article class="skill-card glass-card reveal" style="--reveal-delay: 160ms;">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
+                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
+                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
+                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
+                </svg>
+              </div>
+              <div>
+                <h3>Backend Technologies</h3>
+                <span class="mono-label">SERVER &amp; APIS</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item__row"><span>RESTful API Design</span><span class="skill-level">Intermediate</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="REST API proficiency" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 72%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Server-Side Logic</span><span class="skill-level">Intermediate</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Server-side logic proficiency" aria-valuenow="68" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 68%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Authentication Concepts</span><span class="skill-level">Foundational</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Authentication proficiency" aria-valuenow="65" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 65%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>HTTP &amp; JSON Protocols</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="HTTP and JSON proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 76%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 4: Databases -->
+          <article class="skill-card glass-card reveal" style="--reveal-delay: 200ms;">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Databases</h3>
+                <span class="mono-label">DATA &amp; MODELING</span>
+              </div>
+            </div>
+            <ul class="skill-list">
+              <li class="skill-item">
+                <div class="skill-item__row"><span>SQL &amp; Querying</span><span class="skill-level">Proficient</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="SQL proficiency" aria-valuenow="76" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 76%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>MySQL / PostgreSQL</span><span class="skill-level">Intermediate</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Relational database proficiency" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 70%;"></span>
+                </div>
+              </li>
+              <li class="skill-item">
+                <div class="skill-item__row"><span>Schema Normalization</span><span class="skill-level">Intermediate</span></div>
+                <div class="skill-meter" role="progressbar" aria-label="Schema design proficiency" aria-valuenow="72" aria-valuemin="0" aria-valuemax="100">
+                  <span class="skill-meter__fill" style="--skill-level: 72%;"></span>
+                </div>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Category 5: Tools and Technologies -->
+          <article class="skill-card skill-card--wide glass-card reveal" style="--reveal-delay: 240ms;">
+            <div class="skill-card__header">
+              <div class="skill-card__icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path>
+                </svg>
+              </div>
+              <div>
+                <h3>Tools and Technologies</h3>
+                <span class="mono-label">WORKFLOW &amp; DEVOPS</span>
+              </div>
+            </div>
+            <div class="tool-chips">
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>Git &amp; GitHub</span>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>VS Code</span>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>Linux / Terminal</span>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>Chrome DevTools</span>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>Embedded Prototyping</span>
+              </div>
+              <div class="tool-chip">
+                <span class="tool-chip__dot" aria-hidden="true"></span>
+                <span>Figma / UI Wireframing</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         4. PROJECTS SECTION
+    ========================================================= -->
+    <section class="projects section" id="projects">
+      <div class="container">
+        <div class="section-header section-header--split reveal">
+          <div>
+            <span class="section-kicker">03 / SELECTED PROJECTS</span>
+            <h2 class="section-title">Featured work and upcoming builds.</h2>
+          </div>
+
+          <!-- Project Filter Controls -->
+          <div class="project-filters" role="group" aria-label="Filter projects by category">
+            <button type="button" class="filter-btn is-active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="hardware">Embedded &amp; Safety</button>
+            <button type="button" class="filter-btn" data-filter="web">Web &amp; UI</button>
+            <button type="button" class="filter-btn" data-filter="upcoming">Placeholders</button>
+          </div>
+        </div>
+
+        <div class="projects__grid" id="projects-grid">
+          <!-- Project 1: Motorcycle Blind-Spot Detection and Collision Warning System -->
+          <article class="project-card glass-card reveal" data-category="hardware" data-tilt>
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-blindspot.svg"
+                alt="Illustration of Motorcycle Blind-Spot Detection and Collision Warning System radar zones"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-card__badge">Featured Hardware/Software</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Motorcycle Blind-Spot Detection and Collision Warning System</h3>
+              <p class="project-card__desc">
+                An assistive rider safety system designed to monitor rear-lateral blind spots in real time, evaluate approaching vehicle proximity, and trigger immediate visual or haptic collision warnings to reduce lane-change risks.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>Embedded C / C++</li>
+                <li>Proximity Sensors</li>
+                <li>Microcontroller</li>
+                <li>Alert Logic</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#placeholder-github-blindspot" class="btn btn--sm btn--secondary" data-placeholder-link="GitHub repository URL for Motorcycle Blind-Spot System">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#placeholder-demo-blindspot" class="btn btn--sm btn--primary" data-placeholder-link="Live Demo or Hardware Walkthrough URL">
+                  <span>Live Demo</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Personal Portfolio Website -->
+          <article class="project-card glass-card reveal" style="--reveal-delay: 80ms;" data-category="web" data-tilt>
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-portfolio.svg"
+                alt="Preview illustration of Personal Portfolio Website dark UI"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-card__badge">Web Architecture</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">Personal Portfolio Website</h3>
+              <p class="project-card__desc">
+                A minimalist, responsive personal portfolio built purely with semantic HTML5, modern CSS3, and Vanilla JavaScript. Features glassmorphic cards, dark/light theme persistence, scroll-reveal animations, and zero external runtime frameworks.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies used">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>Vanilla JavaScript</li>
+                <li>Responsive Design</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#placeholder-github-portfolio" class="btn btn--sm btn--secondary" data-placeholder-link="GitHub repository URL for Personal Portfolio">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#home" class="btn btn--sm btn--primary">
+                  <span>Live Demo</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Future Project Placeholder #1 -->
+          <article class="project-card project-card--placeholder glass-card reveal" style="--reveal-delay: 140ms;" data-category="upcoming" data-tilt>
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-placeholder.svg"
+                alt="Placeholder preview for future software project"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-card__badge">Upcoming Slot 01</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">[Future Project Title &mdash; Placeholder]</h3>
+              <p class="project-card__desc">
+                Reserved card for an upcoming web application or API-driven project. Replace this description with the problem solved, architecture decisions, and key outcomes once built.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies placeholder">
+                <li>JavaScript</li>
+                <li>REST API</li>
+                <li>SQL Database</li>
+                <li>TBD</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#placeholder-github-future-1" class="btn btn--sm btn--secondary" data-placeholder-link="GitHub repository URL for Future Project 1">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#placeholder-demo-future-1" class="btn btn--sm btn--primary" data-placeholder-link="Live Demo URL for Future Project 1">
+                  <span>Live Demo</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 4: Future Project Placeholder #2 -->
+          <article class="project-card project-card--placeholder glass-card reveal" style="--reveal-delay: 200ms;" data-category="upcoming" data-tilt>
+            <div class="project-card__media">
+              <img
+                src="assets/images/project-placeholder.svg"
+                alt="Placeholder preview for second future software project"
+                loading="lazy"
+                width="640"
+                height="380"
+              />
+              <span class="project-card__badge">Upcoming Slot 02</span>
+            </div>
+            <div class="project-card__body">
+              <h3 class="project-card__title">[Future Project Title &mdash; Placeholder]</h3>
+              <p class="project-card__desc">
+                Reserved slot for a future systems, algorithms, or data-focused build. Update with screenshots, repository URL, and live preview once ready to publish.
+              </p>
+              <ul class="tech-tags" aria-label="Technologies placeholder">
+                <li>Python</li>
+                <li>C++</li>
+                <li>Algorithms</li>
+                <li>TBD</li>
+              </ul>
+              <div class="project-card__actions">
+                <a href="#placeholder-github-future-2" class="btn btn--sm btn--secondary" data-placeholder-link="GitHub repository URL for Future Project 2">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                  <span>GitHub</span>
+                </a>
+                <a href="#placeholder-demo-future-2" class="btn btn--sm btn--primary" data-placeholder-link="Live Demo URL for Future Project 2">
+                  <span>Live Demo</span>
+                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                    <polyline points="15 3 21 3 21 9"></polyline>
+                    <line x1="10" y1="14" x2="21" y2="3"></line>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. EDUCATION SECTION (TIMELINE)
+    ========================================================= -->
+    <section class="education section" id="education">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">04 / EDUCATION</span>
+          <h2 class="section-title">Academic background and foundation.</h2>
+          <p class="section-subtitle">
+            Replace the placeholders below with your institution names, degree program, and study years.
+          </p>
+        </div>
+
+        <div class="timeline" aria-label="Academic timeline">
+          <div class="timeline__line" aria-hidden="true"></div>
+
+          <article class="timeline__item reveal">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__top">
+                <span class="timeline__year">[20XX &ndash; Present]</span>
+                <span class="timeline__tag">Undergraduate</span>
+              </div>
+              <h3 class="timeline__course">B.Tech (Bachelor of Technology) in Computer Science</h3>
+              <p class="timeline__institution">[University or College Name &mdash; Placeholder]</p>
+              <p class="timeline__details">
+                Core focus areas: Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems, Operating Systems, and Software Engineering.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline__item reveal" style="--reveal-delay: 120ms;">
+            <div class="timeline__marker" aria-hidden="true"></div>
+            <div class="timeline__card glass-card">
+              <div class="timeline__top">
+                <span class="timeline__year">[20XX &ndash; 20XX]</span>
+                <span class="timeline__tag">Higher Secondary</span>
+              </div>
+              <h3 class="timeline__course">[Higher Secondary / High School Diploma &mdash; Science Stream]</h3>
+              <p class="timeline__institution">[School / Junior College Name &mdash; Placeholder]</p>
+              <p class="timeline__details">
+                Built foundational analytical skills in Mathematics, Physics, and introductory Computer Science.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. CERTIFICATIONS & ACHIEVEMENTS SECTION
+    ========================================================= -->
+    <section class="credentials section" id="certifications">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">05 / CERTIFICATIONS &amp; ACHIEVEMENTS</span>
+          <h2 class="section-title">Verified milestones &amp; placeholder slots.</h2>
+          <p class="section-subtitle">
+            Dedicated cards for your earned certifications, courses, hackathon recognitions, and academic achievements.
+          </p>
+        </div>
+
+        <div class="credentials__columns">
+          <!-- Certifications Group -->
+          <div class="credentials__group">
+            <h3 class="group-label reveal">Certifications</h3>
+            <div class="credential-cards">
+              <article class="credential-card glass-card reveal">
+                <div class="credential-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <div class="credential-card__content">
+                  <span class="mono-label">[ISSUER PLACEHOLDER &bull; 20XX]</span>
+                  <h4>[Certification Title Placeholder #1]</h4>
+                  <p>Add a brief description of the completed course, technical track, or verified credential ID.</p>
+                </div>
+              </article>
+
+              <article class="credential-card glass-card reveal" style="--reveal-delay: 80ms;">
+                <div class="credential-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <div class="credential-card__content">
+                  <span class="mono-label">[ISSUER PLACEHOLDER &bull; 20XX]</span>
+                  <h4>[Certification Title Placeholder #2]</h4>
+                  <p>Slot for an industry, cloud, web development, or programming certification you have earned.</p>
+                </div>
+              </article>
+
+              <article class="credential-card glass-card reveal" style="--reveal-delay: 160ms;">
+                <div class="credential-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <circle cx="12" cy="8" r="7"></circle>
+                    <polyline points="8.21 13.89 7 23 12 20 17 23 15.79 13.88"></polyline>
+                  </svg>
+                </div>
+                <div class="credential-card__content">
+                  <span class="mono-label">[ISSUER PLACEHOLDER &bull; 20XX]</span>
+                  <h4>[Certification Title Placeholder #3]</h4>
+                  <p>Slot for an additional specialization, workshop, or verified credential link.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+
+          <!-- Achievements Group -->
+          <div class="credentials__group">
+            <h3 class="group-label reveal">Achievements</h3>
+            <div class="credential-cards">
+              <article class="credential-card glass-card reveal" style="--reveal-delay: 100ms;">
+                <div class="credential-card__icon credential-card__icon--alt" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+                  </svg>
+                </div>
+                <div class="credential-card__content">
+                  <span class="mono-label">[ACHIEVEMENT PLACEHOLDER &bull; 20XX]</span>
+                  <h4>[Hackathon / Competition Recognition Placeholder]</h4>
+                  <p>Add details about any hackathon placement, coding contest milestone, or technical showcase recognition.</p>
+                </div>
+              </article>
+
+              <article class="credential-card glass-card reveal" style="--reveal-delay: 180ms;">
+                <div class="credential-card__icon credential-card__icon--alt" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+                    <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+                    <path d="M4 22h16"></path>
+                    <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+                    <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+                    <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+                  </svg>
+                </div>
+                <div class="credential-card__content">
+                  <span class="mono-label">[ACHIEVEMENT PLACEHOLDER &bull; 20XX]</span>
+                  <h4>[Academic or Open-Source Milestone Placeholder]</h4>
+                  <p>Highlight dean&rsquo;s list honors, club leadership, or open-source contributions once ready to add.</p>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         7. CONTACT SECTION
+    ========================================================= -->
+    <section class="contact section" id="contact">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-kicker">06 / CONTACT</span>
+          <h2 class="section-title">Let&rsquo;s connect and build something great.</h2>
+          <p class="section-subtitle">
+            Have an internship opportunity, project idea, or question? Reach out via email, social links, or the message form below.
+          </p>
+        </div>
+
+        <div class="contact__grid">
+          <!-- Contact Info & Copy Email -->
+          <aside class="contact__info glass-card reveal">
+            <h3>Direct Channels</h3>
+            <p class="contact__lead">
+              Replace the placeholder contact handles below with your own email address and profiles.
+            </p>
+
+            <div class="email-box">
+              <div>
+                <span class="mono-label">EMAIL ADDRESS</span>
+                <a href="mailto:your.email@example.com" class="email-box__address" id="contact-email">
+                  your.email@example.com
+                </a>
+              </div>
+              <button
+                type="button"
+                class="btn btn--sm btn--secondary copy-btn"
+                id="copy-email-btn"
+                data-email="your.email@example.com"
+                aria-label="Copy email address to clipboard"
+              >
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+                  <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+                </svg>
+                <span id="copy-email-label">Copy</span>
+              </button>
+            </div>
+
+            <div class="social-links">
+              <a href="#placeholder-github-profile" class="social-card" data-placeholder-link="Your GitHub Profile URL">
+                <span class="social-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                  </svg>
+                </span>
+                <div>
+                  <strong>GitHub</strong>
+                  <span>github.com/your-username</span>
+                </div>
+                <svg class="social-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+
+              <a href="#placeholder-linkedin-profile" class="social-card" data-placeholder-link="Your LinkedIn Profile URL">
+                <span class="social-card__icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+                    <rect x="2" y="9" width="4" height="12"></rect>
+                    <circle cx="4" cy="4" r="2"></circle>
+                  </svg>
+                </span>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <span>linkedin.com/in/your-profile</span>
+                </div>
+                <svg class="social-card__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="7" y1="17" x2="17" y2="7"></line>
+                  <polyline points="7 7 17 7 17 17"></polyline>
+                </svg>
+              </a>
+            </div>
+          </aside>
+
+          <!-- Frontend-Only Contact Form -->
+          <form class="contact__form glass-card reveal" id="contact-form" novalidate style="--reveal-delay: 100ms;">
+            <div class="form-header">
+              <h3>Send a Message</h3>
+              <span class="mono-label">FRONTEND UI DEMO</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="sender-name">Your Name</label>
+                <input type="text" id="sender-name" name="name" placeholder="Jane Doe" autocomplete="name" required />
+                <span class="field-error" id="error-name" aria-live="polite"></span>
+              </div>
+              <div class="form-field">
+                <label for="sender-email">Email Address</label>
+                <input type="email" id="sender-email" name="email" placeholder="jane@example.com" autocomplete="email" required />
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-subject">Subject</label>
+              <input type="text" id="sender-subject" name="subject" placeholder="Project inquiry or collaboration" required />
+              <span class="field-error" id="error-subject" aria-live="polite"></span>
+            </div>
+
+            <div class="form-field">
+              <label for="sender-message">Message</label>
+              <textarea id="sender-message" name="message" rows="5" placeholder="Write your message here..." required></textarea>
+              <span class="field-error" id="error-message" aria-live="polite"></span>
+            </div>
+
+            <div class="form-footer">
+              <button type="submit" class="btn btn--primary" id="submit-btn">
+                <span>Send Message</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"></line>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+                </svg>
+              </button>
+              <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       8. FOOTER
+  ========================================================= -->
+  <footer class="site-footer">
+    <div class="container footer__container">
+      <div class="footer__left">
+        <a href="#home" class="nav__brand">
+          <span class="brand-text">Vasudev V Nair</span>
+        </a>
+        <p class="footer__copy">
+          &copy; <span id="current-year">2026</span> Vasudev V Nair. All rights reserved. Built with static HTML5, CSS3 &amp; Vanilla JS.
+        </p>
+      </div>
+
+      <div class="footer__right">
+        <div class="footer__socials" aria-label="Social media links">
+          <a href="#placeholder-github-profile" class="icon-btn" aria-label="GitHub profile" data-placeholder-link="Your GitHub Profile URL">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+            </svg>
+          </a>
+          <a href="#placeholder-linkedin-profile" class="icon-btn" aria-label="LinkedIn profile" data-placeholder-link="Your LinkedIn Profile URL">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="mailto:your.email@example.com" class="icon-btn" aria-label="Send email">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+              <polyline points="22,6 12,13 2,6"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <button type="button" class="btn btn--sm btn--secondary" id="back-to-top" aria-label="Back to top">
+          <span>Back to Top</span>
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="12" y1="19" x2="12" y2="5"></line>
+            <polyline points="5 12 12 5 19 12"></polyline>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Back-to-Top Button -->
+  <button type="button" class="floating-top" id="floating-top-btn" aria-label="Scroll back to top" title="Back to top">
+    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true"></div>
+
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
